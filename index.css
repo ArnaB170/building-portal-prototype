@@ -1,0 +1,84 @@
+/* 1. General Page Setup (Centers everything) */
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f6;
+    text-align: center;
+}
+
+/* 2. Button Styling (Makes them look clickable and modern) */
+button {
+    margin: 10px;
+    padding: 12px 24px;
+    font-size: 16px;
+    background-color: #007BFF; /* A clean blue */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #0056b3; /* Darkens slightly when hovered */
+}
+
+/* 3. Form Inputs (For the Tenant Page) */
+input, textarea {
+    width: 100%;
+    max-width: 300px;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-family: inherit;
+}
+
+/* 4. Dashboard Layout */
+#dashboardCards {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+/* 5. The Complaint Cards (For the Owner Page) */
+.card {
+    background-color: white;
+    padding: 20px;
+    margin: 10px;
+    width: 320px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Adds the floating shadow */
+    text-align: left;
+    border-left: 5px solid #cc0000; /* Adds a red priority stripe on the side */
+}
+
+.card h3 {
+    margin-top: 0;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.card p {
+    color: #666;
+    margin: 0;
+    line-height: 1.5;
+}
+
+/* 6. Link Styling (For the "Go Back" text) */
+a {
+    color: #007BFF;
+    text-decoration: none;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
